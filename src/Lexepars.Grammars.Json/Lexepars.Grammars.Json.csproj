@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFrameworks>net8.0;net9.0;net10.0</TargetFrameworks>
     <Description>JSON grammar based on Lexepars parser lib.</Description>
     <Copyright>Copyright © 2018</Copyright>
     <AssemblyTitle>Lexepars.Grammars.Json</AssemblyTitle>
